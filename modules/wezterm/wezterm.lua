@@ -1,7 +1,7 @@
 local wezterm = require('wezterm')
 
 local config = {
-	font		= wezterm.font('Fira Code'),
+	font		= wezterm.font_with_fallback({ 'Fira Code', 'Noto Sans CJK JP' }),
 	font_size	= 13,
 
 	front_end	= "WebGpu",
