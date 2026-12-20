@@ -11,7 +11,7 @@
     gateway.enable = true;
     settings = {
       model = {
-        default = "gpt-6.2-sol-900k";
+        default = "gpt-6.1-sol-900k";
         provider = "openai-codex";
       };
       agent.reasoning_effort = "medium";
